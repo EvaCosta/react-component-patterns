@@ -1,0 +1,74 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  line-height: 1;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn--primary {
+  background: #6366f1;
+  color: white;
+  border-color: #6366f1;
+}
+.btn--primary:hover:not(:disabled) {
+  background: #4f46e5;
+  border-color: #4f46e5;
+}
+.btn--secondary {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #e2e8f0;
+}
+.btn--secondary:hover:not(:disabled) {
+  background: #e2e8f0;
+}
+.btn--outline {
+  background: transparent;
+  color: #6366f1;
+  border-color: #6366f1;
+}
+.btn--outline:hover:not(:disabled) {
+  background: #eef2ff;
+}
+.btn--danger {
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+.btn--danger:hover:not(:disabled) {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+.btn--sm {
+  font-size: 12px;
+  padding: 6px 12px;
+}
+.btn--md {
+  font-size: 14px;
+  padding: 10px 20px;
+}
+.btn--lg {
+  font-size: 16px;
+  padding: 14px 28px;
+}
+.btn__spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,78 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Introducao" />
+
+# React Component Library
+
+Biblioteca de componentes React construída com **TypeScript** e documentada com **Storybook**.
+
+Este projeto demonstra padrões de componentização em 3 níveis de complexidade progressiva.
+
+---
+
+## Stack
+
+| Tecnologia | Uso |
+|---|---|
+| **React 19** | Biblioteca UI |
+| **TypeScript** | Tipagem estática |
+| **Vite** | Build tool |
+| **Storybook 10** | Documentação de componentes |
+| **CVA** | Gerenciamento de variantes |
+
+---
+
+## Componentes
+
+### Nivel 1 — Basico
+Componentes simples que demonstram **props**, **children** e **tipagem TypeScript**.
+
+- **Button** — Variantes (primary, secondary, outline, danger), tamanhos (sm, md, lg), estados (loading, disabled)
+- **Card** — Container com composicao via `children`
+
+### Nivel 2 — Intermediario
+Componentes que usam **CVA para variantes**, **callback props** e **renderizacao de listas**.
+
+- **Alert** — 4 variantes de tipo com class-variance-authority, suporte a dismiss
+- **ProductCard** — Card de produto com callback props, lista interativa com `.map()`
+
+### Nivel 3 — Avancado
+Padroes avancados: **Compound Components**, **Custom Hooks**, **Context API**.
+
+- **Tabs** — Compound Component (Tabs, TabList, Tab, TabPanel) com Context API
+- **useCart** — Hook customizado para gerenciamento de carrinho
+- **useFavorites** — Hook customizado para sistema de favoritos
+
+---
+
+## Patterns utilizados
+
+| Pattern | Componente | Descricao |
+|---|---|---|
+| Props + Tipagem | Button | Interface TypeScript define o contrato |
+| Children / Composicao | Card | Aceita qualquer conteudo filho |
+| CVA Variants | Button, Alert | Variantes declarativas com class-variance-authority |
+| Callback Props | ProductCard | Filho notifica pai via funcao |
+| List Rendering | ProductList | `.map()` com `key` para listas |
+| Custom Hooks | useCart, useFavorites | Logica de estado reutilizavel |
+| Compound Components | Tabs | Sub-componentes compartilham estado via Context |
+| Barrel Exports | Todos | `index.ts` simplifica imports |
+
+---
+
+## Como usar
+
+```bash
+# Instalar dependencias
+npm install
+
+# Rodar aplicacao demo
+npm run dev
+
+# Rodar Storybook
+npm run storybook
+
+# Build para producao
+npm run build
+npm run build-storybook
+```
